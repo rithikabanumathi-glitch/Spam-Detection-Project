@@ -1,0 +1,8 @@
+notebook
+ipykernel
+pandas
+matplotlib
+flask
+scikit-learn
+numpy
+scipy
